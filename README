@@ -1,0 +1,26 @@
+# Employee Complaint Management System (Console-Based)
+
+## Description
+A Java console-based application for managing employee complaints, allowing users to register complaints and administrators to track and update their status.
+
+## Tech Stack
+- Java
+- JDBC
+- MySQL
+
+## Features
+- Add employee complaints  
+- View complaints  
+- Update complaint status  
+- Delete complaints  
+- Status tracking: PENDING, IN_PROGRESS, RESOLVED  
+
+## Enum Usage
+Complaint status is managed using Java Enum to ensure valid and consistent values.
+
+```java
+public enum ComplaintStatus {
+    PENDING,
+    IN_PROGRESS,
+    RESOLVED
+}
